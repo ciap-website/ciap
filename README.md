@@ -121,4 +121,4 @@ This website fulfills all mandatory SEBI requirements for Investment Advisory Se
 
 ## License
 
-© 2024 Creaegis Investment Advisers Pvt Ltd. All rights reserved.
+© 2026 Creaegis Investment Advisers Pvt Ltd. All rights reserved.
