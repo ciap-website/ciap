@@ -12,7 +12,7 @@ const CompanyInfo = () => {
               className="id" 
               target="_blank" 
               rel="noopener noreferrer"
-              href="/assets/annexure-e-investor-charter-in-respect-of-ias.pdf#toolbar=0"
+              href="/assets/Investor%20Charter%20-%20Updated.pdf#toolbar=0"
             > 
               Investor Charter 
             </a>
@@ -20,11 +20,11 @@ const CompanyInfo = () => {
           <li>
             <a 
               className="id" 
-              href="/assets/complaint-data-to-be-displayed-by-ias.pdf#toolbar=0" 
+              href="/assets/Complaint%20Data.pdf#toolbar=0" 
               target="_blank" 
               rel="noopener noreferrer"
             >
-              SEBI Complaints
+              Investor Complaints
             </a>
           </li>
           <li>
